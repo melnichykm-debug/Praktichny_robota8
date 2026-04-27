@@ -1,0 +1,2 @@
+Hello stream response
+This text is streamed from a local file.

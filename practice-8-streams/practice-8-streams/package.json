@@ -1,0 +1,17 @@
+{
+  "name": "practice-8-streams-nodejs",
+  "version": "1.0.0",
+  "description": "Practice 8 Streams in Node.js for eu-node-basics-workshop without frameworks",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js 3000",
+    "file": "node src/8.1-stream-file-response.js 3000",
+    "upload": "node src/8.2-write-request-to-file.js 3000",
+    "uppercase": "node src/8.3-transform-uppercase.js 3000",
+    "stats": "node src/8.4-count-chunks-bytes.js 3000",
+    "safe": "node src/8.5-stream-error-handling.js 3000"
+  },
+  "keywords": ["nodejs", "streams", "readable", "writable", "transform"],
+  "author": "Rubanka Oleksandr Volodymyrovych",
+  "license": "MIT"
+}
